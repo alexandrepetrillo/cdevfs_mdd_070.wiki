@@ -29,3 +29,12 @@ retrouver une ville par ses coordonnées
 pour une ville, itérer sur l’ensemble de ses bâtiments 
 
 
+## Exercice Decorator pattern
+Soit la classe Email, 
+avec un constructeur prenant le paramètre "texte" de type String 
+et la méthode envoyer() qui écrit dans la console le contenu de l'email
+On souhaite ajouter les fonctionnalités suivantes : 
+1. envoyer un texte avec signature ajoutée automatiquement
+1. envoyer un texte avec un "Bonjour madame, monsieur" ajouté automatiquement
+1. envoyer un texte avec une signature et un "Bonjour madame, monsieur" ajoutés automatiquement
+Proposer une solution utilisant le Decorator Pattern : UML + code JAVA (ou pseudo code) + code pour produire l'envoi des 3 messages cités
