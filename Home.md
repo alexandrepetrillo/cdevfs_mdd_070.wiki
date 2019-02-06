@@ -38,3 +38,10 @@ On souhaite ajouter les fonctionnalités suivantes :
 1. envoyer un texte avec un "Bonjour madame, monsieur" ajouté automatiquement
 1. envoyer un texte avec une signature et un "Bonjour madame, monsieur" ajoutés automatiquement
 Proposer une solution utilisant le Decorator Pattern : UML + code JAVA (ou pseudo code) + code pour produire l'envoi des 3 messages cités
+
+## Exercice Iterator pattern
+Soit la classe ArbreBinaire possedant le constructure new ArbreBinaire(String etiquette)
+et les propriétés (get/set) filsGauche et filsDroit de type ArbreBinaire, 
+et le getter de le propriété etiquette
+A l'aide du pattern iterator proposez une conception permettant d'itérer sur chaque noeud de l'arbre
+UML + code JAVA (ou pseudo code) + code pour créer un arbre et le parcourir, en le parcourant on écrira dans la console le nom de l'étiquette
