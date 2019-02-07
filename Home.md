@@ -9,9 +9,7 @@ Les cogneurs sont soit des guerriers soit des rôdeurs.
 
 Les guerriers doivent accumuler de la rage
 
-Les rôdeurs sont toujours accompagnés d’un familier qui possède son propre nom et son propre niveau. ils sont liés à la 
-
-vie à la mort, si l’un meurt l’autre aussi
+Les rôdeurs sont toujours accompagnés d’un familier qui possède son propre nom et son propre niveau. ils sont liés à la vie à la mort, si l’un meurt l’autre aussi 
 
 
 
