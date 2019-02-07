@@ -1,3 +1,5 @@
+alexandre.petrillo@gmail.com
+
 ## Exercice : Jeu de rôle (modélisation UML diagramme de classe)
 Tous les personnes ont un nom et un niveau
 
